@@ -107,6 +107,11 @@ footer { margin-top: 46px; padding-top: 16px; border-top: 1px solid var(--rule);
   footer { text-align: left; }
 }
 
+@media (max-width: 440px) {
+  .contact-links .email { flex-basis: 100%; text-align: center; }
+  .contact-links .email + li::before { content: none; }
+}
+
 @media (max-width: 380px) {
   main { padding-inline: 16px; }
   #experience h3 { font-size: .9375rem; }
