@@ -94,11 +94,24 @@ footer { margin-top: 46px; padding-top: 16px; border-top: 1px solid var(--rule);
   .publication-list { gap: 32px; }
   .entry-heading { display: block; }
   .entry-heading .date { margin: 2px 0; }
+  #experience .entry {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    column-gap: 8px;
+  }
+  #experience .entry-heading { display: contents; }
+  #experience h3, #experience .entry-description { grid-column: 1 / -1; }
+  #experience .entry-description { text-wrap: balance; }
+  #experience .date { grid-area: 2 / 2; margin: 0; }
   footer { text-align: left; }
 }
 
 @media (max-width: 380px) {
   main { padding-inline: 16px; }
+  #experience h3 { font-size: .9375rem; }
+  #experience .role { font-size: .875rem; }
+  #experience .date { font-size: .8125rem; }
   .contact-links li + li::before { margin-inline: 7px; }
 }
 
