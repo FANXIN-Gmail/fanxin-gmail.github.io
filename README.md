@@ -1,6 +1,6 @@
 # Xin Fan — Academic Homepage
 
-The academic homepage is published in Simplified Chinese at https://fanxin-gmail.github.io/zh.html.
+The academic homepage is published in English at https://fanxin-gmail.github.io/en.html.
 
 This is a static site: no framework, package installation, JavaScript, or build step is required. GitHub Pages publishes the root of the `main` branch; `.nojekyll` disables Jekyll processing.
 
@@ -8,8 +8,8 @@ The jobs and internship overviews are maintained separately in `FANXIN-Gmail/job
 
 ## Update the homepage
 
-- Edit the homepage in `zh.html`. Preserve published paper titles, author names, and conference and journal names. The root `index.html` and the former English and Japanese URLs (`en.html` and `ja.html`) redirect directly to `zh.html`.
-- **Biography and contact links:** edit the `BIO` section in `zh.html`.
+- Edit the homepage in `en.html`. Preserve published paper titles, author names, and conference and journal names. The root `index.html` and the former Chinese and Japanese URLs (`zh.html` and `ja.html`) redirect directly to `en.html`.
+- **Biography and contact links:** edit the `BIO` section in `en.html`.
 - **Research summary:** keep a concise PhD introduction with graduate school, laboratory, and supervisor, followed by past research, ongoing interests, and current research. Bold the current research topics. The September 23, 2026 revision removes the master's-degree sentence and earlier non-LLM research from the introduction.
 - **Selected Publications:** edit the `PUBLICATIONS` section. This curated list includes first-author, equal-contribution, and collaborative papers. Duplicate an `<article>` block for a new paper, give it unique IDs, preserve the published author order, and bold Xin Fan. Keep `* Equal contribution` and all relevant author markers together.
 - **Paper resources:** link to public publisher pages, DOIs, arXiv, or public project repositories. Label an overview/data repository `Project`; use `Code` only for an available implementation. Omit resources that are not public; do not upload unpublished drafts.
@@ -17,7 +17,7 @@ The jobs and internship overviews are maintained separately in `FANXIN-Gmail/job
 - **Venue metrics:** the owner requested removal of all CORE ranks, journal impact factors, and the explanatory metrics note on October 1, 2026. Do not display venue metrics in any language. Retain the equal-contribution note and author asterisks.
 - **Photo:** the homepage temporarily uses the owner's social media profile image, `assets/xin-fan-social.jpg` (640 × 457), at its original aspect ratio. To replace it later, update the `img` in the `PHOTO` section, its descriptive alt text, and its actual pixel dimensions. Keep `fetchpriority="high"` for this image.
 - **Figures:** store them in `assets/`, add meaningful alt text and intrinsic dimensions, and preserve their aspect ratio. The images link to their full-size versions. Use `publication text-only` for a paper without a figure.
-- **Education, experience, and funding:** edit the corresponding sections of `zh.html`. Update the footer date after substantive changes.
+- **Education, experience, and funding:** edit the corresponding sections of `en.html`. Update the footer date after substantive changes.
 - **Appearance:** edit `stylesheet.css`; the single-column mobile layout begins at 700px.
 - **Footer:** show only the last-updated date. The owner requested removal of the visible layout-inspiration credit on September 7, 2026; keep that provenance in this maintenance document.
 
